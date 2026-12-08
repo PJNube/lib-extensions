@@ -14,6 +14,7 @@ const MetadataFileName = "extension.json"
 
 type Dependency struct {
 	Version string `json:"version"`
+	Restart bool   `json:"restart,omitempty"`
 }
 
 type Dependencies struct {
