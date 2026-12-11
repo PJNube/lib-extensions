@@ -24,7 +24,7 @@ var EngineAccessKeys = []string{"shmRead", "delegatedWrite", "auditRead", "engin
 
 // delegatedWriteCapabilities are the capabilities delegatedWrite may grant.
 var delegatedWriteCapabilities = []string{
-	"updateValues", "override", "callActions", "annotate", "add", "remove", "move", "copy", "edges", "userAccess",
+	"updateValues", "override", "callActions", "annotate", "add", "remove", "move", "copy", "edges", "userAccess", "disable", "alarm",
 }
 
 // EngineAccess is what a CE extension asks the control engine for: read
